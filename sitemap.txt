@@ -1,3 +1,5 @@
+https://sharkkcode.github.io/2026/10/22/HTB-Titanic/
+https://sharkkcode.github.io/2026/10/22/HTB-LinkVortex/
 https://sharkkcode.github.io/2026/09/26/Riverside-Flat/
 https://sharkkcode.github.io/2025/05/21/OSINT-Exercise-011-walkthrough/
 https://sharkkcode.github.io/2025/01/17/Use-Ghidra-to-find-the-offset-of-SSL-write-in-the-chrome-dll-file-from-Chrome-version-129-0-6668-71/
@@ -46,15 +48,16 @@ https://sharkkcode.github.io/tags/index.html
 https://sharkkcode.github.io/categories/index.html
 https://sharkkcode.github.io/
 https://sharkkcode.github.io/tags/CTF/
+https://sharkkcode.github.io/tags/ANN/
 https://sharkkcode.github.io/tags/ML/
 https://sharkkcode.github.io/tags/homework/
-https://sharkkcode.github.io/tags/ANN/
 https://sharkkcode.github.io/tags/TA/
 https://sharkkcode.github.io/tags/Crypto/
 https://sharkkcode.github.io/tags/PWN/
 https://sharkkcode.github.io/tags/CVE/
 https://sharkkcode.github.io/tags/Windows/
 https://sharkkcode.github.io/tags/ETW/
+https://sharkkcode.github.io/tags/Hack-The-Box/
 https://sharkkcode.github.io/tags/note/
 https://sharkkcode.github.io/tags/OSINT/
 https://sharkkcode.github.io/tags/integrate/
