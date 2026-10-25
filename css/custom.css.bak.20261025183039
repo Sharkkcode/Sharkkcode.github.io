@@ -1,0 +1,73 @@
+/* 關掉折行模式帶來的 counter 行號 */
+#article-container .highlight .line::before {
+  content: none !important;
+}
+/* 讓無空格的長 URL 也能斷行 */
+#article-container .highlight pre,
+#article-container .highlight .line {
+  word-break: break-all !important;
+}
+
+/* 基準字級放大到 17px 後，把文章大標題縮回原本的視覺大小 */
+#post-info .post-title {
+  font-size: 2.2em !important;
+}
+@media screen and (max-width: 768px) {
+  #post-info .post-title {
+    font-size: 1.6em !important;
+  }
+}
+
+/* ===== CATPPUCCIN-MOCHA-START ===== */
+[data-theme='dark'] {
+  --global-bg: #1e1e2e;
+  --card-bg: #181825;
+  --sidebar-bg: #181825;
+  --search-bg: #181825;
+  --preloader-bg: #1e1e2e;
+  --preloader-color: #cdd6f4;
+  --font-color: #cdd6f4;
+  --text-highlight-color: #f5e0dc;
+  --white: #cdd6f4;
+  --search-input-color: #cdd6f4;
+  --search-result-title: #cdd6f4;
+  --blockquote-color: #bac2de;
+  --blockquote-bg: #181825;
+  --toc-link-color: #a6adc8;
+  --text-bg-hover: #313244;
+  --btn-bg: #313244;
+  --btn-color: #cdd6f4;
+  --btn-hover-color: #cba6f7;
+  --hr-border: #313244;
+  --hr-before-color: #cba6f7;
+  --light-grey: #cdd6f4;
+  --dark-grey: #45475a;
+  --scrollbar-color: #45475a;
+  --tab-border-color: #313244;
+  --tab-botton-bg: #313244;
+  --tab-botton-color: #cdd6f4;
+  --tab-button-hover-bg: #45475a;
+  --tab-button-active-bg: #1e1e2e;
+  --hl-color: #cdd6f4;
+  --hl-bg: #181825;
+  --hltools-bg: #11111b;
+  --hltools-color: #9399b2;
+  --hlnumber-bg: #181825;
+  --hlnumber-color: #6c7086;
+  --hlscrollbar-bg: #313244;
+  --timeline-bg: #313244;
+}
+[data-theme='dark'] #article-container code {
+  background: #313244;
+  color: #f38ba8;
+}
+[data-theme='dark'] #article-container pre > code {
+  background: #181825;
+  color: #cdd6f4;
+}
+[data-theme='dark'] img,
+[data-theme='dark'] #article-container iframe,
+[data-theme='dark'] .note {
+  filter: none !important;
+}
+/* ===== CATPPUCCIN-MOCHA-END ===== */
