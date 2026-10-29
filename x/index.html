@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>x</title>
+<style>
+  :root{--base:#1e1e2e;--text:#cdd6f4;--subtext:#a6adc8;--mauve:#cba6f7;--blue:#89b4fa}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--base);color:var(--text);
+    font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;
+    min-height:100vh;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:16px;padding:16px;text-align:center;
+  }
+  .logo{font-size:72px;font-weight:800;color:var(--mauve);letter-spacing:-3px;line-height:1}
+  .tag{color:var(--subtext);font-size:15px}
+  .clock{font-variant-numeric:tabular-nums;color:var(--blue);font-size:14px}
+  .home{color:var(--mauve);text-decoration:none;font-size:14px;margin-top:8px}
+  .home:hover{color:var(--blue)}
+</style>
+</head>
+<body>
+  <div class="logo">x</div>
+  <p class="tag">施工中 🚧</p>
+  <div class="clock" id="clock"></div>
+  <a class="home" href="/">← 回首頁</a>
+<script>
+  function tick(){const d=new Date(),p=n=>String(n).padStart(2,'0');
+    document.getElementById('clock').textContent=
+    `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`}
+  tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
