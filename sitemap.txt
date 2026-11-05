@@ -1,3 +1,4 @@
+https://sharkkcode.github.io/2026/11/05/%E8%B1%86%E8%8E%8A/
 https://sharkkcode.github.io/2026/10/25/%E7%94%A8%E6%9C%89%E9%99%90%E7%8B%80%E6%85%8B%E6%A9%9F%E8%A7%A3-LeetCode-65-Valid-Number/
 https://sharkkcode.github.io/2026/10/22/HTB-Titanic/
 https://sharkkcode.github.io/2026/10/22/HTB-LinkVortex/
@@ -59,14 +60,14 @@ https://sharkkcode.github.io/tags/CVE/
 https://sharkkcode.github.io/tags/Windows/
 https://sharkkcode.github.io/tags/ETW/
 https://sharkkcode.github.io/tags/Hack-The-Box/
-https://sharkkcode.github.io/tags/OSINT/
 https://sharkkcode.github.io/tags/note/
+https://sharkkcode.github.io/tags/OSINT/
 https://sharkkcode.github.io/tags/integrate/
 https://sharkkcode.github.io/tags/ARG/
 https://sharkkcode.github.io/tags/SHELLCTF/
+https://sharkkcode.github.io/tags/Program-Security/
 https://sharkkcode.github.io/tags/Web-Security-Academy/
 https://sharkkcode.github.io/tags/SQL-injection/
-https://sharkkcode.github.io/tags/Program-Security/
 https://sharkkcode.github.io/tags/LeetCode/
 https://sharkkcode.github.io/categories/Information-Security/
 https://sharkkcode.github.io/categories/Artificial-Intelligence/
